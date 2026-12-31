@@ -12623,6 +12623,7 @@
 +.cgnne.com
 +.cgown.com
 +.cgris.net
++.cgsan.com
 +.cgsec.com
 +.cgt48.com
 +.cgtsg.com
@@ -13449,6 +13450,7 @@
 +.cynee.net
 +.cyruc.com
 +.cys.world
++.cysuo.com
 +.cyuew.com
 +.cyzwb.com
 +.cz-yk.com
@@ -27490,6 +27492,7 @@
 +.aso114.com
 +.aso120.com
 +.asoasm.com
++.asofme.com
 +.asosde.com
 +.asp168.com
 +.asp300.com
@@ -28671,6 +28674,7 @@
 +.cddlkj.net
 +.cddscj.com
 +.cddsgk.com
++.cddyjy.com
 +.cdfcjg.com
 +.cdgdad.com
 +.cdggzy.com
@@ -47724,6 +47728,8 @@ o.pki.goog
 +.asklink.com
 +.askpanda.cc
 +.asnowsz.com
++.asofone.com
++.asofone.xyz
 +.asp8php.com
 +.aspnet.tech
 +.asxrpcb.com
@@ -49986,6 +49992,7 @@ o.pki.goog
 +.doshome.com
 +.dotamax.com
 +.dotgate.com
++.doubao.link
 +.doubean.com
 +.doubilm.com
 +.doubo03.com
@@ -62349,6 +62356,7 @@ c.admob.com
 +.allawnfs.com
 +.allchips.com
 +.allinpay.com
++.allsaints.tv
 +.alltoall.net
 +.alltobid.com
 +.alltosun.com
@@ -68003,6 +68011,7 @@ c.admob.com
 +.kbtingdu.com
 +.kcbebank.com
 +.kchezhan.com
++.kdgalaxy.com
 +.kdgcsoft.com
 +.kdhj-edu.net
 +.keaidian.com
@@ -85753,6 +85762,8 @@ recaptcha.net
 +.allinpaygx.com
 +.allinpayhb.com
 +.allinpaysz.com
++.allsaints.site
++.allsaintsm.com
 +.allsenseww.com
 +.allshiping.com
 +.allstatics.com
@@ -93267,6 +93278,7 @@ gstatic-cn.com
 +.allenmarket.com
 +.alliancebrh.com
 +.allied-corp.com
++.allsaints.group
 +.alonemonkey.com
 +.amchamchina.org
 +.amflowbikes.com
@@ -93360,6 +93372,7 @@ gstatic-cn.com
 +.baidu-mgame.com
 +.baidudaquan.com
 +.baidustatic.com
++.baiduyijian.com
 +.baiduyuncdn.com
 +.baiduyuncdn.net
 +.baiduyundns.com
@@ -100609,6 +100622,7 @@ www.gstatic.com
 +.qianlimafile.com
 +.qianqiankeji.xyz
 +.qianshuixing.com
++.qianwenaiapi.com
 +.qianxingniwo.com
 +.qianxuecloud.com
 +.qianxueyunke.com
@@ -107133,6 +107147,7 @@ wear.googleapis.com
 +.tencentcloudcore.com
 +.tencentcloudipv6.com
 +.tencentcloudlive.com
++.tencentcloudmaas.com
 +.tengchangjiancai.com
 +.tez-tencentclb.cloud
 +.tezhongzhuangbei.com
